@@ -4,6 +4,12 @@ Una raccolta originale di prompt pratici, indipendenti dal modello e progettati 
 
 [README principale](README.md) · [Sfoglia i prompt](#raccolte) · [Adattatori per modello](models/README.md) · [Contribuisci](CONTRIBUTING.md) · [Sostieni](#sostieni-il-progetto)
 
+## Prova un prompt QA
+
+Parti da un input piccolo e controllabile: **una modifica all'email di ricevuta, un controllo riportato come superato e nessuna evidenza sui retry**. L'output utile distingue fatti, lacune e responsabili della review.
+
+Leggi l'[esempio QA](examples/qa-evidence-review.md), poi usa il [prompt QA 4](prompts/qa-testing.md#4-prepare-a-release-readiness-evidence-review). Non serve installare nulla per leggere e copiare; l'esecuzione richiede uno strumento AI a scelta e le relative condizioni. L'esempio è illustrativo, non un risultato misurato.
+
 ## Perché esiste
 
 Molte librerie puntano sul numero di prompt. Questa punta sulla qualità di ciò che succede dopo la risposta: assunzioni visibili, output controllabili, fonti separate dalle inferenze e un controllo umano esplicito.

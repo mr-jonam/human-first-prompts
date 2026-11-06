@@ -1,0 +1,43 @@
+{
+  "schema": "mr-jonam.first-use-integrity.v1",
+  "change_id": "fff21b07-27e7-4fcb-9ba3-ca15ad4c6e0f",
+  "owner_ref": "mr-jonam",
+  "date": "2026-11-06",
+  "source_base_commit": "0e9974c08e116be202dbee5675e09ab5c8923c04",
+  "existing_identity_record": "PROVENANCE.md",
+  "scope": "Only the listed original documentation, private strategy where applicable, and component review additions; no application-code or historical-dependency audit.",
+  "representation": "UTF-8 text with CRLF normalised to LF; working-tree content before the local change commit",
+  "license": {
+    "path": "LICENSE",
+    "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e97061aa4776753820d151f6e557c1bdaed2eb14c26fa743c3b6a30ed942d9c9"
+    },
+    {
+      "path": "README.it.md",
+      "sha256": "def6cc4c7ddda5f7c3b8ca35f8243ce032118b3c91c6ec96e65595c8cb1904e9"
+    },
+    {
+      "path": "examples/qa-evidence-review.md",
+      "sha256": "ed37ebc6add84b79de88dd4d8310a95708e851b14b9f0de1f4f69cbb1d795616"
+    },
+    {
+      "path": "prompts/qa-testing.md",
+      "sha256": "fd1af6a120abd194816c4cfc8c9fde7ffcd4cbc336eb8063ced64d885f3c8ea2"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "a92d9f079ea029de9c0090cd5ccf7a160a9f0e63f112bbf642a482f5598d6669"
+    },
+    {
+      "path": "LICENSE-DECISION.md",
+      "sha256": "fc10cb2d53f5907f434fb8ec7d6f96bb35c96dfe08a6549be6335efd7cca7c82"
+    }
+  ],
+  "signing": null,
+  "identity_envelope": null,
+  "limitations": "Unsigned additive integrity evidence; not DRM, guaranteed tracing or conclusive proof of legal ownership. Existing records are preserved."
+}

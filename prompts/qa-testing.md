@@ -2,6 +2,8 @@
 
 These prompts help teams prepare evidence and questions. They do **not** execute tests, certify quality, approve a release, or replace a qualified QA/testing specialist.
 
+[See a fictional input and reviewable response shape](../examples/qa-evidence-review.md) before using a prompt. The example shows what to reject as well as what to keep.
+
 ## Choose one evidence question
 
 | Your next discussion | Start here | Review before using the draft |

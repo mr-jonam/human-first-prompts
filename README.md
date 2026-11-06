@@ -23,6 +23,12 @@ Every prompt gives the model enough context to be useful, asks it to expose unce
 
 > AI can draft, challenge, organize, and simulate. It cannot own your goals, verify reality on its own, or accept responsibility for the result.
 
+## Try one QA prompt
+
+Start with a small, inspectable input: **a receipt-email change, one reported passing check and no retry evidence**. The useful output separates what is known, what is missing and who must review it.
+
+[Read the worked QA example](examples/qa-evidence-review.md), then use [QA prompt 4](prompts/qa-testing.md#4-prepare-a-release-readiness-evidence-review). No installation is required to read or copy; executing a prompt needs an AI tool of your choice and its own terms. The example is illustrative, not a measured model result.
+
 ## The CLEAR pattern
 
 Each prompt uses a compact briefing pattern you can reuse anywhere:

@@ -23,3 +23,5 @@ rg "^## [0-9]+\." prompts | Measure-Object
 rg "Human check" prompts
 git diff --check
 ```
+
+- QA demonstration: `examples/qa-evidence-review.md`; bilingual, synthetic, and explicitly editorial rather than a claimed model evaluation.
