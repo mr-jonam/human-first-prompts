@@ -10,6 +10,8 @@ Parti da un input piccolo e controllabile: **una modifica all'email di ricevuta,
 
 Leggi l'[esempio QA](examples/qa-evidence-review.md), poi usa il [prompt QA 4](prompts/qa-testing.md#4-prepare-a-release-readiness-evidence-review). Non serve installare nulla per leggere e copiare; l'esecuzione richiede uno strumento AI a scelta e le relative condizioni. L'esempio è illustrativo, non un risultato misurato.
 
+**Una domanda per te:** quale affermazione della bozza metteresti in dubbio per prima, e perché? [Condividi un breve feedback sull'esempio](https://github.com/mr-jonam/human-first-prompts/issues/new?template=example-feedback.md). Va bene anche un commento sulla sola lettura: non serve eseguire un modello o proporre un nuovo prompt. Sono benvenuti italiano e inglese; usa solo dettagli inventati.
+
 ## Perché esiste
 
 Molte librerie puntano sul numero di prompt. Questa punta sulla qualità di ciò che succede dopo la risposta: assunzioni visibili, output controllabili, fonti separate dalle inferenze e un controllo umano esplicito.

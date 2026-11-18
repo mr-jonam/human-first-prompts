@@ -29,6 +29,8 @@ Start with a small, inspectable input: **a receipt-email change, one reported pa
 
 [Read the worked QA example](examples/qa-evidence-review.md), then use [QA prompt 4](prompts/qa-testing.md#4-prepare-a-release-readiness-evidence-review). No installation is required to read or copy; executing a prompt needs an AI tool of your choice and its own terms. The example is illustrative, not a measured model result.
 
+**One question for you:** which claim in the draft would you challenge first, and why? [Share a short example-feedback issue](https://github.com/mr-jonam/human-first-prompts/issues/new?template=example-feedback.md). Feedback on the written example is welcome without running a model or proposing a new prompt. English and Italian are welcome; use synthetic details only.
+
 ## The CLEAR pattern
 
 Each prompt uses a compact briefing pattern you can reuse anywhere:

@@ -6,7 +6,7 @@
 - Model-specific guidance: `models/README.md`; base prompts remain provider-neutral.
 - Reusable authoring format: `templates/prompt-canvas.md`.
 - Tests: run the documented PowerShell checks and `git diff --check`.
-- Config: `.github/FUNDING.yml`, issue forms, and pull request template.
+- Config: `.github/FUNDING.yml`, prompt-proposal issue form, reading-feedback Markdown issue template, and pull request template.
 - CI: intentionally absent; avoid recurring GitHub Actions usage for static content.
 - License: CC BY 4.0 for repository content. See `LICENSE-DECISION.md` and `NOTICE`.
 - Attribution: reuse must credit `https://github.com/mr-jonam/human-first-prompts` and note changes.

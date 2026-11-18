@@ -1,0 +1,39 @@
+{
+  "schema": "mr-jonam.visibility-feedback-integrity.v1",
+  "change_id": "cb3bb243-44af-4258-a01b-40021d5f9587",
+  "owner_ref": "mr-jonam",
+  "date": "2026-11-18",
+  "source_base_commit": "89285fcf1566c502c0a01a6b5d5b993cd443ad95",
+  "existing_identity_record": ".provenance/discovery-2026-11-03.json",
+  "scope": "Only listed original editorial changes, template and component review; private coordinator also includes aggregate KPI observations and planning. No application-code or full historical rights audit.",
+  "representation": "UTF-8 text with CRLF normalised to LF; working-tree content before local change commit",
+  "license": {
+    "path": "LICENSE",
+    "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "533fc612b9a95b313603dfa45664c550b7749ddab61ae4be0bdde8ad44afcaa7"
+    },
+    {
+      "path": "README.it.md",
+      "sha256": "48318576133931c6b5d32af993a4daf78070158c45e16e67e80bb6a4fc74755a"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "24a00293674afbc627177abd53d85acc36c3df4440c6b571a0eb6eded99d51f4"
+    },
+    {
+      "path": "LICENSE-DECISION.md",
+      "sha256": "4bcbce1442bc7d9e37864c771db5ca0eec2d5e834856d5371e4f17e9b6f551cd"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/example-feedback.md",
+      "sha256": "9b0bb05278198fcc23258e2136422d18efc1709bd56a4553410240875d4a378c"
+    }
+  ],
+  "signing": null,
+  "identity_envelope": null,
+  "limitations": "Unsigned integrity snapshot; no new project identity or private key. Does not establish ownership, adoption or causal impact. Existing provenance remains historical."
+}
